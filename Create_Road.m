@@ -1,4 +1,4 @@
-%% Example Data (Assuming 'Track.local' structure exists)
+ %% Example Data (Assuming 'Track.local' structure exists)
 % --- Define Road Width and Curb Lengths ---
 load Data\Kyalami_Terrain.mat
 load Data\Kyalami_Track.mat
