@@ -1,4 +1,4 @@
-% --- Script to Map a Geo-Referenced Image to a 3D Surface with Upsampling ---
+%% --- Script to Map a Geo-Referenced Image to a 3D Surface with Upsampling ---
 
 % --- 0. User-Defined Parameters ---
 % Choose how you want to define the control points for texture mapping.
